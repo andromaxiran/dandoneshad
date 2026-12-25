@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دندون شاد</string>
+    <string name="app_subtitle">ماجراجویی بهداشت دهان و دندان</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_map">مراحل بازی</string>
+    <string name="nav_stickers">برچسب‌ها</string>
+    <string name="nav_tips">دانستنی‌ها</string>
+    <string name="action_start_adventure">شروع ماجراجویی</string>
+    <string name="action_daily_morning">مسواک صبح</string>
+    <string name="action_daily_night">مسواک شب</string>
+    <string name="action_replay">بازی دوباره</string>
+    <string name="action_next_stage">مرحله بعد</string>
+    <string name="action_back_to_map">بازگشت به نقشه</string>
+    <string name="action_back">بازگشت</string>
+    <string name="toggle_sound_on">صدای بازی روشن است</string>
+    <string name="toggle_sound_off">صدای بازی خاموش است</string>
+    <string name="toggle_voice_on">راهنمای صوتی روشن است</string>
+    <string name="toggle_voice_off">راهنمای صوتی خاموش است</string>
+    <string name="age_tier_young">۳ تا ۵ سال (ساده)</string>
+    <string name="age_tier_older">۶ تا ۹ سال (چالشی)</string>
+    <string name="cd_hero_mascot">شخصیت دندون شاد با تاج و مسواک</string>
+    <string name="cd_sticker_chest">صندوقچه برچسب‌ها و مدال‌های دندون شاد</string>
+    <string name="cd_tips_hero">دندون شاد با سیب و لیوان آب و آینه دندان‌پزشکی</string>
+    <string name="cd_star_icon">ستاره امتیاز</string>
+    <string name="cd_lock_icon">مرحله قفل‌شده</string>
+    <string name="cd_sound_toggle">تغییر وضعیت جلوه‌های صوتی</string>
+    <string name="cd_voice_toggle">تغییر وضعیت راهنمای صوتی فارسی</string>
+</resources>

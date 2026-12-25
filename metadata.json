@@ -1,0 +1,6 @@
+{
+  "name": "دندون شاد",
+  "description": "بازی دو بعدی کودکانه آموزش بهداشت دهان و دندان به زبان فارسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
